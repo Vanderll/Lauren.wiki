@@ -39,7 +39,7 @@
 #*For those probesets within a gene/isoform, collapse down into 1 representative value (the 1st principal component) IF the correlation <math> > 0.25 </math>.  Think about creating a dendrogram for each gene/isofrom and just cutting the tree at a correlation = 0.25.  
 
 #Remove outlier arrays
-   
+
 #Filter out low heritability probesets (or transcript clusters):
 
 #*Heritability <math> < 0.33 </math> removed from dataset
