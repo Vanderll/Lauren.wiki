@@ -13,7 +13,7 @@
 
 #Filter out low heritability probesets (or transcript clusters):
 
-#*Heritability \l 0.33 removed from dataset
+#*Heritability <math> < 0.33 </math> removed from dataset
 
 #Calculate Strain Means
 
