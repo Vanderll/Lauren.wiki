@@ -6,7 +6,34 @@
 
 Found perl script online (http://seqanswers.com/forums/archive/index.php/t-32162.html) named split.pl
 
+On the Phenogen Server Run:
 <pre>
 cd /data2/kiemele/forLaura/rn5_BLAT_20141014/rn5_referenceByChr
 perl split.pl /data2/saba/BNLx.SHR/RNA-Seq/index/rn5_No_Random.fa
 </pre>
+
+
+split.pl Code:
+
+#!/usr/bin/perl
+
+$f = $ARGV[0]; #get the file name
+
+open (INFILE, "<$f")
+or die "Can't open: $f $!";
+
+while (<INFILE>) {
+$line = $_;
+chomp $line;
+if ($line =~ /\>/) { #if has fasta >
+close OUTFILE;
+$new_file = substr($line,1);
+$new_file .= ".fa";
+open (OUTFILE, ">$new_file")
+or die "Can't open: $new_file $!";
+}
+print OUTFILE "$line\n";
+}
+close OUTFILE;
+</pre>
+ 
