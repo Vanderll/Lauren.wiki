@@ -14,7 +14,7 @@ perl split.pl /data2/saba/BNLx.SHR/RNA-Seq/index/rn5_No_Random.fa
 
 
 split.pl Code:
-
+<pre>
 #!/usr/bin/perl
 
 $f = $ARGV[0]; #get the file name
