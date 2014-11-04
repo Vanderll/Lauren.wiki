@@ -21,11 +21,31 @@
 
 #*Same method as finding outlier arrays.  Create a dendrogram with height = 1 - correlation.  Examine manually.  
 
+'''Code''': One R file, called preparingExprsData_LVupdated.R has all these steps
+
 ====Steps for Prepping RNAseq Derived Transcript Clusters====
 #Filter out non-expressed probesets (or transcript clusters) based on detection above background (DABG) levels (so far only done in LXS panel):
-#*Use a DABG p-value <math> < 0.0001 </math> to determine those detected above background
-#*More than 50% of the RI samples need to be DABG
-# 
 
+#*Use a DABG p-value <math> < 0.0001 </math> to determine those detected above background
+
+#*More than 50% of the RI samples need to be DABG
+
+#Determine Which Probesets Hit the Same Gene/Isofrom
+
+#*Genes/Isoforms are determined on the reconstructed transcriptome based on the parental RNAseq data.  You can make dataset based on those that represent genes or those that represent unique isoforms.  
+
+#Collapse Common Gene/Isoform Probesets
+
+#*For those probesets within a gene/isoform, collapse down into 1 representative value (the 1st principal component) IF the correlation <math> > 0.25 <\math>.  Think about creating a dendrogram for each gene/isofrom and just cutting the tree at a correlation = 0.25.  
+
+#Remove outlier arrays
+   
+#Filter out low heritability probesets (or transcript clusters):
+
+#*Heritability <math> < 0.33 </math> removed from dataset
+
+#Remove outlier strains
+
+'''Code''': Multiple files.  Laura performed steps 1-3.  I performed steps 4-6 in R, file name is getExprDataset.R
 
   
