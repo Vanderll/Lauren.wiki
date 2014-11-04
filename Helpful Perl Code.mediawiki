@@ -14,7 +14,7 @@ perl split.pl /data2/saba/BNLx.SHR/RNA-Seq/index/rn5_No_Random.fa
 
 
 split.pl Code:
-'''perl
+```perl
 #!/usr/bin/perl
 
 $f = $ARGV[0]; #get the file name
@@ -35,4 +35,4 @@ or die "Can't open: $new_file $!";
 print OUTFILE "$line\n";
 }
 close OUTFILE;
-''' 
+``` 
