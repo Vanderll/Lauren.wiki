@@ -3,7 +3,7 @@
 ====Steps====
 #Filter out non-expressed probesets (or transcript clusters) based on detection above background (DABG) levels:
 
-#* Use a DABG p-value \l 0.0001 to determine those detected above background
+#* Use a DABG p-value <math> < 0.0001 </math> to determine those detected above background
 
 #* Set out some sort of threshold to filter on the number of arrays detected above background.  In the past, I have used a very liberal setting of only 1% of the arrays need to be expressed above background to keep the probeset in the dataset, but have also used as much as 50% of the arrays must be expressed above background (most conservative setting I've used so far).   
 
