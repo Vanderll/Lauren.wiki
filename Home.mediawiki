@@ -6,7 +6,7 @@ Welcome to the Lauren wiki!
 
 [[Bar Charts|Bar Charts]]
 
-===Common Array Processing===
+===Array Processing===
 
 [[Steps for Processing Expression Array Data for Analysis|Steps for Processing Expression Array Data for Analysis]]
 
