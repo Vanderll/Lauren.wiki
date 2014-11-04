@@ -7,17 +7,17 @@
 
 #* Set out some sort of threshold to filter on the number of arrays detected above background.  In the past, I have used a very liberal setting of only 1% of the arrays need to be expressed above background to keep the probeset in the dataset, but have also used as much as 50% of the arrays must be expressed above background (most conservative setting I've used so far).   
 
-#Remove outlier arrays
+#Remove outlier arrays:
 
 #*Create a dendrogram with height = 1 = correlation.  Examine manually.  In the LXS DID paper, used cut-offs distance greater than 0.0025.
 
-#Filter out low heritability probesets (or transcript clusters)
+#Filter out low heritability probesets (or transcript clusters):
 
 #*Heritability \l 0.33 removed from dataset
 
 #Calculate Strain Means
 
-#Remove outlier strains
+#Remove outlier strains:
 
 #*Same method as finding outlier arrays.  Create a dendrogram with height = 1 - correlation.  Examine manually.  
   
