@@ -8,9 +8,9 @@ Welcome to the Lauren wiki!
 
 ===Common Array Processing===
 
-[[Common Array Processing|Steps for Processing Expression Array Data for Analysis]]
+[[Steps for Processing Expression Array Data for Analysis|Steps for Processing Expression Array Data for Analysis]]
 
-[[Common Array Processing|Steps for Genetical Genomic Analysis]]
+[[Steps for Genetical Genomic Analysis|Steps for Genetical Genomic Analysis]]
 
 ==Helpful Perl Code==
 
