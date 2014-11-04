@@ -1,6 +1,6 @@
 ==Processing Expression Array Data for Analysis==
 
-====Steps====
+====Steps for Prepping Affymetrix Defined Probesets or Transcript Clusters====
 #Filter out non-expressed probesets (or transcript clusters) based on detection above background (DABG) levels:
 
 #* Use a DABG p-value <math> < 0.0001 </math> to determine those detected above background
@@ -20,4 +20,12 @@
 #Remove outlier strains:
 
 #*Same method as finding outlier arrays.  Create a dendrogram with height = 1 - correlation.  Examine manually.  
+
+====Steps for Prepping RNAseq Derived Transcript Clusters====
+#Filter out non-expressed probesets (or transcript clusters) based on detection above background (DABG) levels (so far only done in LXS panel):
+#*Use a DABG p-value <math> < 0.0001 </math> to determine those detected above background
+#*More than 50% of the RI samples need to be DABG
+# 
+
+
   
