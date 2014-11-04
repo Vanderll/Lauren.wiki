@@ -14,5 +14,5 @@ Welcome to the Lauren wiki!
 
 ==Helpful Perl Code==
 
-===[[Helpful Perl Code|Splitting Up Whole Genome FASTA File by Chr]]===
+[[Helpful Perl Code|Splitting Up Whole Genome FASTA File by Chr]]
  
