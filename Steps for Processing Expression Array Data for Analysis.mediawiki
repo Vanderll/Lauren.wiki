@@ -1,1 +1,9 @@
 ==Processing Expression Array Data for Analysis==
+
+====Steps====
+#Filter out non-expressed probesets (or transcript clusters) based on detection above background (DABG) levels
+#Remove outlier arrays
+#Filter out low heritability probesets (or transcript clusters)
+#Calculate Strain Means
+#Remove outlier strains
+  
