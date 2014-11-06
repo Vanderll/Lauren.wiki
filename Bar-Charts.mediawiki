@@ -1,0 +1,6 @@
+==Create Bar Charts in R==
+
+'''Goal:''' We have QTL peaks (SNPs) and we want to visualize the difference in expression of each allele for the parental strains.  Example problem is we have QTL peaks in the LXS RI panel for drinking-in-the-dark phenotype.  
+
+'''Code:''' See differenceBarCharts.R
+  
