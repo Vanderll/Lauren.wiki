@@ -17,6 +17,11 @@
 
 #Calculate Strain Means
 
+```R
+means = t(apply(cleanedExprs, 1, function(a) lm(a~as.factor(strain) -1)$coefficients))
+colnames(means) = sapply(strsplit(colnames(means), split=")", fixed=TRUE), "[[", 2)
+```
+
 #Remove outlier strains:
 
 #*Same method as finding outlier arrays.  Create a dendrogram with height = 1 - correlation.  Examine manually.  
