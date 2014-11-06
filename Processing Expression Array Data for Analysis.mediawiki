@@ -18,6 +18,7 @@
 #Calculate Strain Means
 
 ```R
+#dataset with rows = probesets and columns = array
 means = t(apply(cleanedExprs, 1, function(a) lm(a~as.factor(strain) -1)$coefficients))
 colnames(means) = sapply(strsplit(colnames(means), split=")", fixed=TRUE), "[[", 2)
 ```
