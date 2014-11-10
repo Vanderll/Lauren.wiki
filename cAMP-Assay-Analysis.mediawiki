@@ -5,13 +5,13 @@
 
 #* Data in long format with normally 7 columns:
 
-###Treatment: full name (e.g. 'vehicle' or 'IBMX + DCUKA 10uM + Nalt 20uM')
-###Standard Dose: The amount of standard (0, except where treatment = "standard")
-###DA (nM): The amount of dopamine
-###DPDPE (uM): The amount of DPDPE (a known delta-opioid receptor agonist)    
-###Naltrindole (uM): The amount of naltrindole (a known delta-opioid receptor antagonist)
-###DCUKA (uM): The amount of DCUKA (drug we are testing to see if it acts like an agonist)
-###Original Value: The original absorbance value
+##Treatment: full name (e.g. 'vehicle' or 'IBMX + DCUKA 10uM + Nalt 20uM')
+##Standard Dose: The amount of standard (0, except where treatment = "standard")
+##DA (nM): The amount of dopamine
+##DPDPE (uM): The amount of DPDPE (a known delta-opioid receptor agonist)    
+##Naltrindole (uM): The amount of naltrindole (a known delta-opioid receptor antagonist)
+##DCUKA (uM): The amount of DCUKA (drug we are testing to see if it acts like an agonist)
+##Original Value: The original absorbance value
 
 #Adjust values to get a ratio for further analysis:  
 
