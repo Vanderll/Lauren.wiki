@@ -2,15 +2,20 @@ Welcome to the Lauren wiki!
 
 ==Helpful R code==
 
-===Bar Charts===
-
-[[Bar Charts|Bar Charts]]
-
 ===Array Processing===
 
 [[Processing Expression Array Data for Analysis|Processing Expression Array Data for Analysis]]
 
 [[Genetical Genomic Analysis|Genetical Genomic Analysis]]
+
+
+===cAMP Assay Analysis===
+
+[[cAMP Assay Analysis|cAMP Assay Analysis]]
+
+===Bar Charts===
+
+[[Bar Charts|Bar Charts]]
 
 ==Helpful Perl Code==
 
