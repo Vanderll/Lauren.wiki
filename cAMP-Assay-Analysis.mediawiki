@@ -16,12 +16,12 @@
 #Adjust values to get a ratio for further analysis:  
 
 ## Adjust for blank: 
-###*Normally have 2 cells which are blanks.  Take average and subtract this from all original values.  Normally is done in excel prior to analysis in R.  
+###Normally have 2 cells which are blanks.  Take average and subtract this from all original values.  Normally is done in excel prior to analysis in R.  
 ## Adjust for NSB
-###*Take average (the blank adjusted absorbance) of each standard dose (normally only 2 cells)
-###*Corrected value = subtracting the NSB value (Absorbance adjusted for blank - NSB) 
+###Take average (the blank adjusted absorbance) of each standard dose (normally only 2 cells)
+###Corrected value = subtracting the NSB value (Absorbance adjusted for blank - NSB) 
 ## Get a ratio
-###*ratio = corrected value/(B0 - NSB)
+###ratio = corrected value/(B0 - NSB)
 
 #Create a Standard Curve
 ##Dose response curve using a 4-parameter log-logistic curve (drm() function in R)
