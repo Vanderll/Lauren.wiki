@@ -8,14 +8,13 @@ Welcome to the Lauren wiki!
 
 [[Genetical Genomic Analysis|Genetical Genomic Analysis]]
 
+===Bar Charts===
+
+[[Bar Charts|Bar Charts]]
 
 ===cAMP Assay Analysis===
 
 [[cAMP Assay Analysis|cAMP Assay Analysis]]
-
-===Bar Charts===
-
-[[Bar Charts|Bar Charts]]
 
 ==Helpful Perl Code==
 
