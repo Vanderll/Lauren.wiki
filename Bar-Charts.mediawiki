@@ -1,4 +1,4 @@
-==Parental Difference in Expression Per Allele==
+==Classic Bar Chart==
 
 '''Example:''' We have QTL peaks (SNPs) and we want to visualize the difference in expression of each allele for the parental strains.  Example problem is we have QTL peaks in the LXS RI panel for drinking-in-the-dark phenotype.  
 
