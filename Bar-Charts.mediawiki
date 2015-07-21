@@ -1,6 +1,13 @@
-==Create Bar Charts in R==
+==Parental Difference in Expression Per Allele==
 
-'''Goal:''' We have QTL peaks (SNPs) and we want to visualize the difference in expression of each allele for the parental strains.  Example problem is we have QTL peaks in the LXS RI panel for drinking-in-the-dark phenotype.  
+'''Example:''' We have QTL peaks (SNPs) and we want to visualize the difference in expression of each allele for the parental strains.  Example problem is we have QTL peaks in the LXS RI panel for drinking-in-the-dark phenotype.  
 
-'''Code:''' See differenceBarCharts.R
+'''Code:''' differenceBarCharts.R
+
+==Classic Bar Chart with Data Points Overlaid==
+
+'''Example:''' I'm interested in plotting the BMI mean +/- standard error for our cases and controls.  I also want to plot the individual data points over the bar chart. 
+
+'''Code:''' barCharts_wIndividualDots.R
+
   
