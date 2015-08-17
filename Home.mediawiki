@@ -6,7 +6,7 @@ Welcome to the Lauren wiki!
 
 [[Processing 3' Array from CEL file to Probeset|Processing 3' Array from CEL file to Probeset]]
 
-[[Summarizing Probesets into Transcript Clusters|Summarizing Probesets into Transcript Clusters]]
+[[Selecting Probesets For Analysis|Selecting Probesets For Analysis]]
 
 [[Genetical Genomic Analysis|Genetical Genomic Analysis]]
 
