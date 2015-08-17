@@ -4,7 +4,9 @@ Welcome to the Lauren wiki!
 
 ===Array Processing===
 
-[[Processing Expression Array Data for Analysis|Processing Expression Array Data for Analysis]]
+[[Processing 3' Array from CEL file to Probeset|Processing 3' Array from CEL file to Probeset]]
+
+[[Summarizing Probesets into Transcript Clusters|Summarizing Probesets into Transcript Clusters]]
 
 [[Genetical Genomic Analysis|Genetical Genomic Analysis]]
 
