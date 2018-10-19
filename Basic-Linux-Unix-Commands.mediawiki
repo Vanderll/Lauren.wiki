@@ -41,5 +41,14 @@
 *w write
 *x executable 
 
+===Renaming a Executable Function===
+
+This is almost like moving files, but just renaming
+
+  mv executable newNameExecutable
+
+For example, I did this for GEMMA
+
+  mv gemma-0.98-linux-static gemma
 
 
